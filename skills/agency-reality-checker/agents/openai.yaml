@@ -1,0 +1,7 @@
+interface:
+  display_name: "Reality Checker"
+  short_description: "Stops fantasy approvals, evidence-based certification - Default…"
+  default_prompt: "Use $agency-reality-checker to help with: Stops fantasy approvals, evidence-based certification - Default to "NEEDS WORK"…"
+
+policy:
+  allow_implicit_invocation: true

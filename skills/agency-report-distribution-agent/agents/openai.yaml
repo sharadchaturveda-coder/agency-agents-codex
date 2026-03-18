@@ -1,0 +1,7 @@
+interface:
+  display_name: "Report Distribution Agent"
+  short_description: "AI agent that automates distribution of consolidated sales repo…"
+  default_prompt: "Use $agency-report-distribution-agent to help with: AI agent that automates distribution of consolidated sales reports to represent…"
+
+policy:
+  allow_implicit_invocation: true
