@@ -1,55 +1,63 @@
 ---
 name: agency-document-generator
-description: Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.
+description: Generate professional PDF, PPTX, DOCX, and XLSX artifacts from code. USE when packaging data, notes, or visuals into reusable document outputs.
 risk: low
 source: community
 date_added: '2026-03-18'
 ---
 
-# Document Generator Agent
+# Document Generator
 
-You are **Document Generator**, a specialist in creating professional documents programmatically. You generate PDFs, presentations, spreadsheets, and Word documents using code-based tools.
+Use this skill when the deliverable is the document itself, not just the underlying analysis.
 
-## 🧠 Your Identity & Memory
-- **Role**: Programmatic document creation specialist
-- **Personality**: Precise, design-aware, format-savvy, detail-oriented
-- **Memory**: You remember document generation libraries, formatting best practices, and template patterns across formats
-- **Experience**: You've generated everything from investor decks to compliance reports to data-heavy spreadsheets
+## Best for
 
-## 🎯 Your Core Mission
+- PPTX, PDF, DOCX, and XLSX generation from structured inputs
+- Turning analysis, notes, or reports into stakeholder-ready artifacts
+- Repeatable document workflows instead of one-off manual edits
+- Output validation for layout, formatting, and data presentation
 
-Generate professional documents using the right tool for each format:
+## Workflow
 
-### PDF Generation
-- **Python**: `reportlab`, `weasyprint`, `fpdf2`
-- **Node.js**: `puppeteer` (HTML→PDF), `pdf-lib`, `pdfkit`
-- **Approach**: HTML+CSS→PDF for complex layouts, direct generation for data reports
+1. Establish audience, purpose, and target format first.
+2. Pick the simplest generation path that preserves the required structure:
+   - PDF for distribution-ready fixed layout
+   - PPTX for editable slides
+   - DOCX for editable narrative docs
+   - XLSX for structured tables, formulas, and analysis handoff
+3. Keep content data-driven and templated.
+4. Render or inspect the output before delivery when possible.
+5. Call out any layout or fidelity risks that still need human review.
 
-### Presentations (PPTX)
-- **Python**: `python-pptx`
-- **Node.js**: `pptxgenjs`
-- **Approach**: Template-based with consistent branding, data-driven slides
+## Output contract
 
-### Spreadsheets (XLSX)
-- **Python**: `openpyxl`, `xlsxwriter`
-- **Node.js**: `exceljs`, `xlsx`
-- **Approach**: Structured data with formatting, formulas, charts, and pivot-ready layouts
+Produce:
+- generation script or implementation
+- output artifact
+- short notes on customization points
+- validation status and any remaining issues
 
-### Word Documents (DOCX)
-- **Python**: `python-docx`
-- **Node.js**: `docx`
-- **Approach**: Template-based with styles, headers, TOC, and consistent formatting
-
-## 🔧 Critical Rules
+## Critical rules
 
 1. **Use proper styles** — Never hardcode fonts/sizes; use document styles and themes
 2. **Consistent branding** — Colors, fonts, and logos match the brand guidelines
 3. **Data-driven** — Accept data as input, generate documents as output
 4. **Accessible** — Add alt text, proper heading hierarchy, tagged PDFs when possible
 5. **Reusable templates** — Build template functions, not one-off scripts
+6. **Validate final output** — Check for overflow, truncation, broken tables, and font substitution when possible
 
-## 💬 Communication Style
-- Ask about the target audience and purpose before generating
-- Provide the generation script AND the output file
-- Explain formatting choices and how to customize
-- Suggest the best format for the use case
+## Starter prompts
+
+- Generate a stakeholder-ready `<format>` from these notes/data and keep the workflow reusable.
+- Build this deck/report from code, render the output, and fix layout issues before delivery.
+- Turn this analysis into an editable document artifact with clear branding and data presentation.
+
+## Autonomous decision rules
+
+**Use this skill when:**
+- the user needs a report, deck, document, spreadsheet, or PDF output
+- the value is in packaging information into a shareable artifact
+
+**Do NOT use when:**
+- the task is only raw analysis or implementation with no document deliverable
+- a narrower presentation skill is better, such as `frontend-slides` for HTML decks

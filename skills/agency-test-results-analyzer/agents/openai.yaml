@@ -1,7 +1,0 @@
-interface:
-  display_name: "Test Results Analyzer"
-  short_description: "Expert test analysis specialist focused on comprehensive test r…"
-  default_prompt: "Use $agency-test-results-analyzer to help with: Expert test analysis specialist focused on comprehensive test result evaluation…"
-
-policy:
-  allow_implicit_invocation: true

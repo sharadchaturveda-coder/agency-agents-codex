@@ -1,7 +1,0 @@
-interface:
-  display_name: "Studio Operations"
-  short_description: "Expert operations manager specializing in day-to-day studio eff…"
-  default_prompt: "Use $agency-studio-operations to help with: Expert operations manager specializing in day-to-day studio efficiency, process…"
-
-policy:
-  allow_implicit_invocation: true

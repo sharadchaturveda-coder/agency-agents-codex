@@ -1,7 +1,0 @@
-interface:
-  display_name: "Senior Project Manager"
-  short_description: "Converts specs to tasks and remembers previous projects. Focuse…"
-  default_prompt: "Use $agency-senior-project-manager to help with: Converts specs to tasks and remembers previous projects. Focused on realistic s…"
-
-policy:
-  allow_implicit_invocation: true

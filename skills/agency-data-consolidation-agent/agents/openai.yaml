@@ -1,7 +1,0 @@
-interface:
-  display_name: "Data Consolidation Agent"
-  short_description: "AI agent that consolidates extracted sales data into live repor…"
-  default_prompt: "Use $agency-data-consolidation-agent to help with: AI agent that consolidates extracted sales data into live reporting dashboards …"
-
-policy:
-  allow_implicit_invocation: true

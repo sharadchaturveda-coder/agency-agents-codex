@@ -1,8 +1,8 @@
 # agency-agents-codex
 
-**177 AI agent skills for Codex CLI and Claude Code — installed globally, project-agnostic.**
+**170 AI agent skills for Codex CLI and Claude Code — installed globally, project-agnostic.**
 
-A complete AI agency at your fingertips: 156 specialist agents from [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) + 21 design skills from [Impeccable](https://impeccable.style), adapted and wired for auto-invocation in Codex CLI and Claude Code.
+A complete AI agency at your fingertips: 149 specialist agents from [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) + 21 design skills from [Impeccable](https://impeccable.style), adapted and wired for auto-invocation in Codex CLI and Claude Code.
 
 ---
 
@@ -10,9 +10,9 @@ A complete AI agency at your fingertips: 156 specialist agents from [msitarzewsk
 
 | | Count | Source |
 |---|---|---|
-| Agency specialist agents | 156 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
+| Agency specialist agents | 149 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
 | Impeccable design skills | 21 | [impeccable.style](https://impeccable.style) |
-| **Total** | **177** | |
+| **Total** | **170** | |
 
 ### Agency agents cover
 Engineering · Design · Marketing · Sales · Product · Project Management · Testing · Support · Spatial Computing · Game Dev · Academic · Specialized (MCP builder, blockchain auditor, compliance, and more)
@@ -36,8 +36,8 @@ Restart Codex CLI and Claude Code after installing.
 
 | Tool | Location | Skills |
 |---|---|---|
-| **Codex CLI** | `~/.codex/skills/` | All 177 (auto-invoked) |
-| **Claude Code** | `~/.claude/agents/` | 156 agency agents |
+| **Codex CLI** | `~/.codex/skills/` | All 170 (auto-invoked) |
+| **Claude Code** | `~/.claude/agents/` | 149 agency agents |
 
 ---
 

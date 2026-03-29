@@ -1,7 +1,0 @@
-interface:
-  display_name: "Sales Data Extraction Agent"
-  short_description: "AI agent specialized in monitoring Excel files and extracting k…"
-  default_prompt: "Use $agency-sales-data-extraction-agent to help with: AI agent specialized in monitoring Excel files and extracting key sales metrics…"
-
-policy:
-  allow_implicit_invocation: true
