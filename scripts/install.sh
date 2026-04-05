@@ -40,5 +40,5 @@ install_claude
 echo ""
 echo "Done! Restart Codex CLI and Claude Code to pick up new skills."
 echo ""
-echo "Codex:       156 agency skills + 21 impeccable skills (auto-invoked)"
-echo "Claude Code: 156 agency agents"
+echo "Codex:       157 agency skills + 21 impeccable skills (auto-invoked)"
+echo "Claude Code: 157 agency agents"

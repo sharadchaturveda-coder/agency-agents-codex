@@ -1,8 +1,8 @@
 # agency-agents-codex
 
-**170 AI agent skills for Codex CLI and Claude Code — installed globally, project-agnostic.**
+**171 AI agent skills for Codex CLI and Claude Code — installed globally, project-agnostic.**
 
-A complete AI agency at your fingertips: 149 specialist agents from [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) + 21 design skills from [Impeccable](https://impeccable.style), adapted and wired for auto-invocation in Codex CLI and Claude Code.
+A complete AI agency at your fingertips: 149 specialist agents from [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) + 21 design skills from [Impeccable](https://impeccable.style) + 1 live-spec enforcement agent, adapted and wired for auto-invocation in Codex CLI and Claude Code.
 
 ---
 
@@ -12,7 +12,8 @@ A complete AI agency at your fingertips: 149 specialist agents from [msitarzewsk
 |---|---|---|
 | Agency specialist agents | 149 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
 | Impeccable design skills | 21 | [impeccable.style](https://impeccable.style) |
-| **Total** | **170** | |
+| Live-spec enforcement agent | 1 | Local extension |
+| **Total** | **171** | |
 
 ### Agency agents cover
 Engineering · Design · Marketing · Sales · Product · Project Management · Testing · Support · Spatial Computing · Game Dev · Academic · Specialized (MCP builder, blockchain auditor, compliance, and more)
@@ -31,6 +32,16 @@ bash scripts/install.sh
 ```
 
 Restart Codex CLI and Claude Code after installing.
+
+### Live-spec enforcement
+
+This repo now includes `agency-live-spec-enforcer`, an auto-invoked implementation-discipline agent for Codex CLI and a Claude Code subagent. Its job is to force non-trivial work back through a single live spec file during the moment plans turn into code.
+
+What it enforces:
+- one canonical live spec file
+- live implementation checklists and sub-checklists
+- spec reconciliation when implementation diverges from plan
+- no stale planning-doc bundles by default
 
 ### What the install script does
 
